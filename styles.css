@@ -1,0 +1,70 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing: border-box;
+}
+
+:root{
+    --color-primary:#3B82F6;
+    --color-text:#456882;
+}
+
+
+body{
+    font-family: "Lavishly Yours", cursive;
+    
+}
+
+h1{
+    margin-bottom: 20px;
+
+}
+
+.sub-text{
+    text-decoration: underline;
+    font-style: italic;
+    text-align: center;
+    color:crimson
+
+}
+
+#main-para{
+    line-height: 1.7;
+    font-size:50px;
+    
+}
+
+h2{
+   
+    font-family: "Mountains of Christmas", serif;
+}
+
+ul li{
+    font-family:"Kablammo", system-ui;
+}
+
+ul li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+ol li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+
+img{
+    border-radius: 20%;
+}
+
+nav ul{
+    display:flex;
+    flex-direction: row;
+    gap:20px;
+    list-style: none;
+
+}
+
+nav ul li{
+    text-decoration-style: none;
+    color:var(--color-text);
+}
